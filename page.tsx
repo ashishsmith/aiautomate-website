@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight, Bot, Zap, Code2, BarChart3, CheckCircle2 } from 'lucide-react'
-import Navbar from '../components/Navbar'
-import Footer from '../components/Footer'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 
 export default function Home() {
   return (

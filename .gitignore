@@ -1,1 +1,7 @@
-node_modules/\ndist/\n.next/\n.env\n.env.local
+.next/
+node_modules/
+dist/
+.vercel/
+.env*
+!.env.example
+.vercel
